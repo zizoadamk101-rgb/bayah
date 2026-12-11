@@ -43,7 +43,8 @@ ol{list-style:none;border-radius:24px;padding:6px 16px;counter-reset:s}
 li{counter-increment:s;display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.9rem}
 li:last-child{border:0}
 li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:#efe7dd;color:#052a2b;display:grid;place-items:center;font-weight:700;font-size:.85rem}
-footer{text-align:center;color:var(--mute);font-size:.8rem;margin-top:34px}
+footer{text-align:center;color:var(--mute);font-size:.85rem;margin-top:34px;line-height:2}
+.mail{display:inline-block;color:var(--ink);border-bottom:1px solid var(--edge)}
 .dock{position:fixed;left:14px;right:14px;bottom:calc(env(safe-area-inset-bottom) + 12px);z-index:2;transform:translateY(160%);visibility:hidden;transition:transform .5s cubic-bezier(.32,.72,0,1),visibility .5s}
 .dock.on{transform:none;visibility:visible}
 .dock .get{margin-top:0}
@@ -87,7 +88,7 @@ footer{text-align:center;color:var(--mute);font-size:.8rem;margin-top:34px}
     <li data-en="If asked, allow your browser to install apps.">إذا طلب منك، اسمح للمتصفح بتثبيت التطبيقات.</li>
     <li data-en="The app is not on Google Play yet, so you may see a warning. Choose More details, then Install anyway.">التطبيق مو على قوقل بلاي حالياً، فممكن يطلع تحذير: اختر «مزيد من التفاصيل» ثم «التثبيت على أي حال».</li>
   </ol>
-  <footer data-en="BAYAH app">تطبيق بيعة</footer>
+  <footer><div data-en="Developed by ZIYAD ADAM">تطوير: ZIYAD ADAM</div><a class="mail" href="mailto:zya66uy@gmail.com" dir="ltr">zya66uy@gmail.com</a></footer>
 </main>
 <div class="dock" id="dock"></div>
 <script>
